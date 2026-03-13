@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there, sou a Clari Rios👋
+
+
+### 🚀 Sobre mim
+Estou iniciando minha jornada na programação!
+Atualmente estudando as metodologias ágeis e lógica de programação.
+
 
 <!--
 **claririos/claririos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
